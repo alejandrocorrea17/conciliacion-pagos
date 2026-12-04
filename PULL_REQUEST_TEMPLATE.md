@@ -1,17 +1,17 @@
-## Qué cambia
-<!-- workflows creados o modificados -->
+## What changes
+<!-- workflows created or modified -->
 
-## Por qué
-<!-- historia de Jira / regla de negocio -->
+## Why
+<!-- user story / business rule -->
 
-## Cómo se probó
-<!-- datos usados, casos felices y de excepción, evidencia -->
+## How it was tested
+<!-- data used, happy path and exception cases, evidence -->
 
 ## Checklist
-- [ ] Workflow Analyzer sin errores
-- [ ] Sin valores quemados (Config / Assets)
-- [ ] Sin credenciales ni datos de clientes en logs
-- [ ] Excepciones de negocio y técnicas separadas
-- [ ] Argumentos con prefijo in_/out_/io_ y anotaciones
+- [ ] Workflow Analyzer with no errors
+- [ ] No hardcoded values (Config / Assets)
+- [ ] No credentials or customer data in logs
+- [ ] Business and system exceptions handled separately
+- [ ] Arguments prefixed in_/out_/io_ and annotated
 
-## Riesgos
+## Risks
